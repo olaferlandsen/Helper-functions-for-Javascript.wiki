@@ -1,7 +1,3 @@
-hjs.isArray
-====
-
-
 ### API
 > hjs.isArray( `mixed` value )
 
