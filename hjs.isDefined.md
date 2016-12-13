@@ -1,5 +1,5 @@
 ##### API
-> hjs.IsDefined( `mixed` value )
+> hjs.isDefined( `mixed` value )
 
 ##### **Arguments**
 - `value` - Is required and accept mixed values to evaluate.
@@ -10,7 +10,7 @@ This function return `true` if variable exists or `false` if not exists.
     
     var a;
     var b;
-    hjs.isObject('a')            // return true
-    hjs.isObject('b')            // return true
-    hjs.isObject('c')            // return false
+    hjs.isDefined('a')            // return true
+    hjs.isDefined('b')            // return true
+    hjs.isDefined('c')            // return false
     
