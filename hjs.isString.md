@@ -1,7 +1,3 @@
-hjs.isString
-====
-
-
 ### API
 > hjs.isString( `mixed` value )
 
