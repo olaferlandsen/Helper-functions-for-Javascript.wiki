@@ -21,3 +21,6 @@ hjs.forEach([1,2,3,4,5,6,7,8,9,0], function(index, value) {
     console.log ( 'index :'+index+'; value :'+value );
 });
 ```
+
+### Alias
+You can use `hjs.each` as alias of `hjs.forEach`.
