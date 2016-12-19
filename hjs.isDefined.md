@@ -1,5 +1,5 @@
 ##### API
-> hjs.isDefined( `mixed` value )
+> hjs.isDefined( `string` value )
 
 ##### **Arguments**
 - `value` - Is required and accept mixed values to evaluate.
